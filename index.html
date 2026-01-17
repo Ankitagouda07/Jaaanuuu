@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Valentine ❤️</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --pink: #ff5f8d;
+      --rose: #ffb3c7;
+      --dark: #140a0a;
+      --light: #fff7f9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #2a0f17, #0e0507 70%);
+      color: var(--light);
+      overflow-x: hidden;
+    }
+
+    /* Floating hearts background */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: url('https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1200&q=60') center/cover;
+      opacity: 0.08;
+      z-index: -2;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 80px 10vw;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(18px);
+      border-radius: 40px;
+      padding: 60px;
+      max-width: 1100px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    h1, h2 {
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 6vw, 4.5rem);
+      text-align: center;
+      color: var(--rose);
+      text-shadow: 0 0 25px rgba(255,95,141,0.6);
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: #ffd6e2;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.9;
+      color: #ffeef3;
+      margin-bottom: 18px;
+    }
+
+    .highlight {
+      color: var(--pink);
+      font-weight: 500;
+    }
+
+    .image-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .image-row img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 30px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+      transition: transform 0.6s ease, box-shadow 0.6s ease;
+    }
+
+    .image-row img:hover {
+      transform: scale(1.05) rotate(-1deg);
+      box-shadow: 0 30px 80px rgba(255,95,141,0.35);
+    }
+
+    .music-btn {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: linear-gradient(135deg, #ff5f8d, #ff9db8);
+      color: #fff;
+      padding: 16px 26px;
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: 500;
+      box-shadow: 0 15px 40px rgba(255,95,141,0.5);
+      z-index: 10;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px 60px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="khuda-bhi.mp3" type="audio/mpeg">
+</audio>
+<div class="music-btn" onclick="toggleMusic()">🎵 Khuda Bhi</div>
+
+<section>
+  <div class="glass">
+    <h1>Happy Valentine’s Day, Jaanuuu ❤️</h1>
+    <p style="text-align:center; max-width:850px; margin:30px auto 0;">
+      This isn’t a website — it’s a quiet place made just for you. A place where every scroll whispers the same truth:
+      distance means nothing when love knows exactly where it belongs.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <h2>About You</h2>
+    <p>
+      You came into my life gently, without noise — and somehow changed everything. You brought calm where there was chaos,
+      warmth where there was distance, and understanding where there was silence.
+    </p>
+    <p>
+      Loving you feels natural, effortless, and safe. Even miles apart, your presence stays with me — in my thoughts,
+      my routines, my quiet moments. You are my peace, my comfort, and my favorite feeling.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <h2>The Way Your Eyes Speak</h2>
+    <p>
+      There’s something about your eyes that feels like home. They don’t just look — they understand.
+      Even through a screen, they soften my worries and tell me exactly what words never could.
+    </p>
+    <p>
+      When you look at me, the world feels quieter — like it’s giving us space. Your eyes carry kindness,
+      patience, and a depth that pulls me in every single time.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <h2>Miles Can’t Touch Us</h2>
+    <p>
+      We don’t have spontaneous hugs or late-night walks — but we have something stronger.
+      We choose each other every day. Through time zones, sleepy calls, missed days, and waiting.
+    </p>
+    <p>
+      Distance didn’t weaken us — it taught us patience, trust, and how deeply two hearts can stay connected
+      without being in the same room. If love can survive this much distance, imagine how strong it will be
+      when there’s none.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <h2>Little Things I Adore</h2>
+    <p>
+      The way your voice changes when you smile. How you talk when you’re sleepy.
+      The pauses before you say something honest.
+    </p>
+    <p>
+      These aren’t small things to me. They’re the moments that make me fall in love with you — again and again.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <h2>Sleeping on Call</h2>
+    <p>
+      She sleeps like a secret the night wants to keep, her face calm, her breath a quiet song I never tire of hearing.
+      The world feels gentler when she dreams — as if even time slows down to admire her peace.
+    </p>
+    <p>
+      Her lashes rest like whispers on her skin, her hair spread out like a halo touched by moonlight.
+      In her sleep, she’s everything soft and beautiful in the world — and I fall in love all over again.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <h2>On Days You’re Tired</h2>
+    <p>
+      On the days you feel drained, quiet, or heavy — you don’t need to be strong for me.
+      Rest. Be soft. I’ll hold the space for you, even from far away.
+    </p>
+    <p>
+      You don’t have to earn love by being okay. You already have it — completely.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <h2>What Loving You Changed</h2>
+    <p>
+      Loving you changed how I see the world. I’m calmer. More patient. More present.
+      You made love feel safe — not dramatic, not confusing — just real.
+    </p>
+    <p>
+      Because of you, I believe in staying. In choosing someone even when life isn’t perfect.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <h2>Midnight Thoughts</h2>
+    <p>
+      At night, when the world slows down, you’re my last thought.
+      I imagine quieter mornings, shared silences, and falling asleep without saying goodbye on a call.
+    </p>
+    <p>
+      Until then, I hold you in every thought. Distance fades — feelings don’t.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <h2>Always You</h2>
+    <p>
+      Agar main hadh se guzar jaaun toh mujhe maaf kar dena…
+      This love is honest, imperfect, emotional, and real.
+    </p>
+    <p>
+      I don’t promise perfection — I promise presence. Today, tomorrow, and every version of life that comes after.
+      You are my choice. Always.
+    </p>
+  </div>
+</section>
+
+<footer>
+  Made softly, lovingly, and only for you ❤️
+</footer>
+
+<script>
+  let playing = false;
+  function toggleMusic() {
+    const music = document.getElementById('bgMusic');
+    if (!playing) {
+      music.play();
+      playing = true;
+    } else {
+      music.pause();
+      playing = false;
+    }
+  }
+</script>
+
+</body>
+</html>
